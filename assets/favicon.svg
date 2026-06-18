@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="La Visión TV">
+  <rect width="64" height="64" rx="12" fill="#0a2a5e"/>
+  <polygon fill="#ffffff" points="14,14 27,14 36,46 30,54 22,54"/>
+  <polygon fill="#4aa9ec" points="40,14 52,14 40,54 33,54 44,24"/>
+</svg>

@@ -1,0 +1,40 @@
+name: Desplegar a HostGator
+
+# Despliega el sitio a HostGator por FTP en cada push a la rama principal.
+# Así, cada commit que subas a GitHub se refleja automáticamente en la web.
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch: {}   # permite lanzarlo manualmente desde la pestaña "Actions"
+
+concurrency:
+  group: deploy-hostgator
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: Subir archivos por FTP
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Sincronizar con HostGator (FTP)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}      # ej: ftp.tudominio.com
+          username: ${{ secrets.FTP_USERNAME }}  # usuario FTP de cPanel
+          password: ${{ secrets.FTP_PASSWORD }}  # contraseña FTP
+          protocol: ftps                          # FTPS (recomendado por HostGator)
+          # Carpeta raíz del dominio en HostGator. Para el dominio principal suele
+          # ser "public_html/". Para un subdominio: "public_html/subdominio/".
+          server-dir: public_html/
+          # Archivos que NO se suben al hosting:
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            README.md
+            **/.DS_Store

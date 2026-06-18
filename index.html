@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Visión TV — Noticias de Ecuador y el mundo</title>
+  <meta name="description" content="La Visión TV: noticias nacionales e internacionales en vivo. Actualidad de Ecuador, política, economía, deportes y el Mundial 2026." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== Topbar ===== -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar__date">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span>Quito, Ecuador · Jueves 18 de junio de 2026</span>
+      </div>
+      <div class="topbar__links">
+        <a href="#"><span class="live-dot"></span> Señal en vivo</a>
+        <a href="redes-sociales.html">Redes sociales</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container header__bar">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="La Visión TV" /></a>
+      <nav class="nav" id="primary-nav">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="nacional.html">Nacional</a>
+        <a href="internacional.html">Internacional</a>
+        <a href="redes-sociales.html">Redes Sociales</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn-live" href="#"><span class="live-dot"></span><span>En vivo</span></a>
+        <button class="icon-btn" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Ticker ===== -->
+  <div class="ticker">
+    <div class="container" style="display:flex;align-items:center;padding:0;max-width:none">
+      <span class="ticker__label">Último minuto</span>
+      <div class="ticker__track">
+        <div class="ticker__move">
+          <span><b>•</b> EE.UU. y Ecuador estrechan cooperación en seguridad tras la visita oficial del presidente Noboa</span>
+          <span><b>•</b> Riesgo país cae a 386 puntos, su nivel más bajo desde 2014</span>
+          <span><b>•</b> Mundial 2026: Ecuador enfrenta a Curazao el sábado en Kansas City</span>
+          <span><b>•</b> Trump firma acuerdo preliminar con Irán y se reabre el Estrecho de Ormuz</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__grid">
+        <!-- Feature principal -->
+        <article class="feature">
+          <img src="https://loremflickr.com/1200/800/ship,tanker,sea?lock=21" alt="Buque petrolero cruza el Estrecho de Ormuz" loading="eager" />
+          <div class="feature__overlay"></div>
+          <div class="feature__body">
+            <span class="chip chip--live"><span class="live-dot"></span> En vivo</span>
+            <h2>EE.UU. e Irán firman un acuerdo preliminar y reabren el Estrecho de Ormuz</h2>
+            <p>El pacto busca poner fin a las hostilidades y restablecer el tránsito marítimo en una de las rutas energéticas más estratégicas del planeta.</p>
+            <div class="feature__meta" style="margin-top:12px">
+              <span class="chip chip--int">Internacional</span><span>Hace 2 horas</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lista lateral -->
+        <div class="side-list">
+          <a class="side-card" href="nacional.html">
+            <div class="side-card__thumb"><img src="https://loremflickr.com/400/400/washington,flag?lock=11" alt="Visita oficial" /></div>
+            <div class="side-card__body">
+              <span class="chip chip--nac">Nacional</span>
+              <h3>Noboa cierra su visita oficial a EE.UU. con acuerdos de seguridad</h3>
+              <div class="meta">Hace 3 horas</div>
+            </div>
+          </a>
+          <a class="side-card" href="nacional.html">
+            <div class="side-card__thumb"><img src="https://loremflickr.com/400/400/soccer,stadium?lock=31" alt="Selección de Ecuador" /></div>
+            <div class="side-card__body">
+              <span class="chip chip--dep">Deportes</span>
+              <h3>La Tri va por su revancha ante Curazao este sábado en Kansas</h3>
+              <div class="meta">Hace 5 horas</div>
+            </div>
+          </a>
+          <a class="side-card" href="nacional.html">
+            <div class="side-card__thumb"><img src="https://loremflickr.com/400/400/finance,stockmarket?lock=41" alt="Economía" /></div>
+            <div class="side-card__body">
+              <span class="chip chip--eco">Economía</span>
+              <h3>Riesgo país baja a 386 puntos, mínimo desde septiembre de 2014</h3>
+              <div class="meta">Hace 6 horas</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Nacional ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Ecuador</h2>
+        <a class="more" href="nacional.html">Ver todas <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="grid">
+
+        <article class="card">
+          <a class="card__media" href="nacional.html">
+            <span class="chip chip--nac">Política</span>
+            <img src="https://loremflickr.com/800/500/parliament,congress?lock=12" alt="Asamblea Nacional" loading="lazy" />
+          </a>
+          <div class="card__body">
+            <h3><a href="nacional.html">La Asamblea aprueba la salida de Ecuador del Sucre con 86 votos</a></h3>
+            <p>El Pleno respaldó la denuncia del tratado del mecanismo regional de pagos, formalizando el retiro del país.</p>
+            <div class="card__meta"><span>Redacción</span><span class="dot"></span><span>Hace 1 día</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="nacional.html">
+            <span class="chip chip--eco">Economía</span>
+            <img src="https://loremflickr.com/800/500/gas,station,fuel?lock=13" alt="Surtidor de combustible" loading="lazy" />
+          </a>
+          <div class="card__body">
+            <h3><a href="nacional.html">Suben las gasolinas Extra y Ecopaís: el galón pasa a USD 3,312</a></h3>
+            <p>El ajuste mensual de precios también elevó el diésel prémium, que llegó a USD 3,251 por galón.</p>
+            <div class="card__meta"><span>Economía</span><span class="dot"></span><span>Hace 1 día</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="nacional.html">
+            <span class="chip chip--nac">Ambiente</span>
+            <img src="https://loremflickr.com/800/500/amazon,rainforest?lock=14" alt="Amazonía ecuatoriana" loading="lazy" />
+          </a>
+          <div class="card__body">
+            <h3><a href="nacional.html">Corte IDH supervisa el cumplimiento de la sentencia del pueblo Sarayaku</a></h3>
+            <p>La audiencia evaluó los avances del Estado ecuatoriano frente a la comunidad kichwa de la Amazonía.</p>
+            <div class="card__meta"><span>Derechos</span><span class="dot"></span><span>Hoy</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Banner patrocinador intermedio ===== -->
+  <div class="container">
+    <div class="sponsor-banner">
+      <small>Espacio publicitario</small>
+      <strong>Tu marca puede estar aquí, frente a toda la audiencia de La Visión TV</strong>
+      <a class="btn btn--primary" href="#sponsors">Quiero anunciar</a>
+    </div>
+  </div>
+
+  <!-- ===== Internacional ===== -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head">
+        <h2>Mundo</h2>
+        <a class="more" href="internacional.html">Ver todas <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="grid">
+
+        <article class="card">
+          <a class="card__media" href="internacional.html">
+            <span class="chip chip--int">Defensa</span>
+            <img src="https://loremflickr.com/800/500/military,soldiers?lock=15" alt="Tropas de la OTAN" loading="lazy" />
+          </a>
+          <div class="card__body">
+            <h3><a href="internacional.html">Hegseth anuncia una revisión de las tropas de EE.UU. en Europa y pide una “OTAN 3.0”</a></h3>
+            <p>El secretario de Defensa cuestionó a los aliados y planteó reformar la estructura de la alianza atlántica.</p>
+            <div class="card__meta"><span>Bruselas</span><span class="dot"></span><span>Hoy</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="internacional.html">
+            <span class="chip chip--int">Medio Oriente</span>
+            <img src="https://loremflickr.com/800/500/city,street?lock=16" alt="Regreso a Tulkarem" loading="lazy" />
+          </a>
+          <div class="card__body">
+            <h3><a href="internacional.html">Familias palestinas regresan a Tulkarem tras permisos temporales del Ejército israelí</a></h3>
+            <p>Los residentes recuperaron pertenencias del campo de refugiados de Cisjordania en accesos de corta duración.</p>
+            <div class="card__meta"><span>Cisjordania</span><span class="dot"></span><span>Ayer</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="internacional.html">
+            <span class="chip chip--dep">Mundial 2026</span>
+            <img src="https://loremflickr.com/800/500/soccer,worldcup?lock=17" alt="Mundial 2026" loading="lazy" />
+          </a>
+          <div class="card__body">
+            <h3><a href="internacional.html">La FIFA hace obligatorias las pausas de hidratación por el calor extremo</a></h3>
+            <p>Por primera vez en la historia del torneo, todos los partidos contarán con cortes para proteger a los jugadores.</p>
+            <div class="card__meta"><span>FIFA</span><span class="dot"></span><span>Hace 2 días</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Social band ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="social-band">
+        <div class="social-band__txt">
+          <h3>Síguenos en nuestras redes sociales</h3>
+          <p>Mira nuestros últimos posts y transmisiones en Facebook, Instagram, TikTok y YouTube.</p>
+        </div>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/lavisiontvec" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://www.instagram.com/lavisiontvec/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1 0 18.6 12 6.6 6.6 0 0 0 12 5.4zm0 10.9A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.8-11.2a1.5 1.5 0 1 1-1.5-1.5 1.5 1.5 0 0 1 1.5 1.5z"/></svg></a>
+          <a href="https://www.tiktok.com/@lavisionec" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.5 3c.3 2.1 1.5 3.6 3.5 3.8V9c-1.3.1-2.5-.3-3.6-1v6.6c0 3.3-2.4 5.4-5.2 5.4A5 5 0 0 1 6 15.3c0-2.9 2.4-5 5.2-5 .3 0 .6 0 .9.1v2.4a3 3 0 0 0-1-.2 2.6 2.6 0 0 0-2.6 2.7 2.6 2.6 0 0 0 5.2.1V3h2.8z"/></svg></a>
+          <a href="https://www.youtube.com/@lavisiontvec" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.7-1.7C19.4 5.2 12 5.2 12 5.2s-7.4 0-8.9.4A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.7 1.7c1.5.4 8.9.4 8.9.4s7.4 0 8.9-.4a2.5 2.5 0 0 0 1.7-1.7C23 15.2 23 12 23 12zM9.7 14.8V9.2l4.8 2.8-4.8 2.8z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Sponsors ===== -->
+  <section class="sponsors" id="sponsors">
+    <div class="container">
+      <div class="sponsors__head">
+        <span>Con el respaldo de</span>
+        <h2>Nuestros patrocinadores</h2>
+      </div>
+      <div class="sponsor-grid">
+        <div class="sponsor"><div><span>Tu Marca</span><small>Patrocinador oficial</small></div></div>
+        <div class="sponsor"><div><span>AndesBank</span><small>Finanzas</small></div></div>
+        <div class="sponsor"><div><span>TeleAndes</span><small>Telecom</small></div></div>
+        <div class="sponsor"><div><span>CaféQuito</span><small>Consumo</small></div></div>
+        <div class="sponsor"><div><span>SeguroSur</span><small>Seguros</small></div></div>
+      </div>
+      <div class="sponsor-cta">
+        <a href="redes-sociales.html#contacto">¿Quieres ser patrocinador de La Visión TV? Escríbenos →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/logo.svg" alt="La Visión TV" />
+          <p>Noticias nacionales e internacionales con la visión de Ecuador. Información en vivo, verificada y al instante.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/lavisiontvec" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+            <a href="https://www.instagram.com/lavisiontvec/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2z"/></svg></a>
+            <a href="https://www.tiktok.com/@lavisionec" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.5 3c.3 2.1 1.5 3.6 3.5 3.8V9c-1.3.1-2.5-.3-3.6-1v6.6c0 3.3-2.4 5.4-5.2 5.4A5 5 0 0 1 6 15.3c0-2.9 2.4-5 5.2-5 .3 0 .6 0 .9.1v2.4a3 3 0 0 0-1-.2 2.6 2.6 0 0 0-2.6 2.7 2.6 2.6 0 0 0 5.2.1V3h2.8z"/></svg></a>
+            <a href="https://www.youtube.com/@lavisiontvec" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.7-1.7C19.4 5.2 12 5.2 12 5.2s-7.4 0-8.9.4A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.7 1.7c1.5.4 8.9.4 8.9.4s7.4 0 8.9-.4a2.5 2.5 0 0 0 1.7-1.7C23 15.2 23 12 23 12zM9.7 14.8V9.2l4.8 2.8-4.8 2.8z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Secciones</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nacional.html">Nacional</a></li>
+            <li><a href="internacional.html">Internacional</a></li>
+            <li><a href="redes-sociales.html">Redes Sociales</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Temas</h4>
+          <ul>
+            <li><a href="nacional.html">Política</a></li>
+            <li><a href="nacional.html">Economía</a></li>
+            <li><a href="internacional.html">Mundo</a></li>
+            <li><a href="internacional.html">Mundial 2026</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>La Visión TV</h4>
+          <ul>
+            <li><a href="redes-sociales.html#contacto">Contacto</a></li>
+            <li><a href="#sponsors">Anuncia con nosotros</a></li>
+            <li><a href="#">Señal en vivo</a></li>
+            <li><a href="#">Quiénes somos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> La Visión TV. Todos los derechos reservados.</span>
+        <span>Hecho en Ecuador 🇪🇨 · Política de privacidad · Términos</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

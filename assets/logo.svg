@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 90" role="img" aria-label="La Visión TV">
+  <style>
+    .w{ fill:#ffffff; font-family:'Archivo','Arial Black',sans-serif; font-weight:800; }
+    .c{ fill:#4aa9ec; }
+  </style>
+  <!-- Monogram V -->
+  <polygon class="w" points="12,16 38,16 56,64 48,74 30,74"/>
+  <polygon class="c" points="62,16 88,16 70,74 58,74 76,30"/>
+  <!-- Wordmark -->
+  <text x="108" y="42" class="w" font-size="34" letter-spacing="1">LA <tspan class="c">V</tspan>ISIÓN</text>
+  <text x="108" y="76" class="w" font-size="26" letter-spacing="6">TV</text>
+</svg>

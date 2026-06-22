@@ -9,3 +9,6 @@ Thumbs.db
 # Logs / temporales
 *.log
 node_modules/
+
+# Artefactos generados
+*.zip
